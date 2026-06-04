@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "WhatsApp Vertical Mode",
+  "version": "1.0",
+  "description": "Adapts WhatsApp Web UI to vertical single-panel navigation",
+
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "icons": {
+    "128": "icon.png"
+  }
+}
